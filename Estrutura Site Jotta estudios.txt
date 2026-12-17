@@ -1,0 +1,7 @@
+Paleta oficial de trabalho
+Azul principal - #0494E2
+Azul luminoso - #00B4F3
+Azul profundo - #071E40
+Amarelo - #FFD400
+Branco - #FFFFFF
+Preto - #000000
