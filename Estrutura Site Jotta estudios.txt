@@ -5,3 +5,12 @@ Azul profundo - #071E40
 Amarelo - #FFD400
 Branco - #FFFFFF
 Preto - #000000
+
+Estrutura do novo site
+Minha sugestão é uma página institucional única, com navegação por seções:
+1. Início — apresentação e proposta de valor.
+2. Serviços — as quatro áreas de atuação.
+3. Portfólio — projetos desenvolvidos.
+4. Sobre a Jotta — história, experiência e metodologia.
+5. Planos — apresentação das soluções comerciais.
+6. Contato — WhatsApp e formulário.
